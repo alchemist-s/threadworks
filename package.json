@@ -1,12 +1,29 @@
 {
-  "name": "threadworks",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "threadworks-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "WebGPU components you copy into your project. Composable primitives for shaders, compute, and visualization.",
+  "license": "MIT",
+  "author": "Al Shahed <alchemistshahed@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alchemist-s/threadworks.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "homepage": "https://threadworks.dev",
+  "bugs": {
+    "url": "https://github.com/alchemist-s/threadworks/issues"
+  },
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "dev": "bun run --filter playground dev",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  }
 }

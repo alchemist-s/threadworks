@@ -1,0 +1,36 @@
+{
+  "name": "threadworks",
+  "version": "0.0.0",
+  "description": "WebGPU components you copy into your project. Composable primitives for shaders, compute, and visualization.",
+  "license": "MIT",
+  "author": "Al Shahed <alchemistshahed@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alchemist-s/threadworks.git",
+    "directory": "packages/threadworks"
+  },
+  "homepage": "https://threadworks.dev",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "webgpu",
+    "wgsl",
+    "shaders",
+    "compute",
+    "visualization",
+    "components"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.50",
+    "typescript": "^5.6.0"
+  }
+}
